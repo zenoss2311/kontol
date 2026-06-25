@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+  I* {
+     margain: 0;
+     padding: 0;
+     box-sizing: border-box;
+    }
+    body{
+        height: 100vh;
+        display: flex;
+        align-item: center;
+        justify-content: center;
+      }
+      .container{
+         display: flex;
+          flex-direction: column;
+          widh: 300px;
+          padding: 15px;
+          border: 1px solid
+           skyblue;
+          b9rder-radius: 5px;
+             }
+             input{
+                 margain: 5px 0px;
+                 height: 33px;
+                 padding: 7px;
+             }
+             button{
+                 height: 33px;
+                 margain: 5px 0px;
+                 background-color;
+                 skybule;
+                 border: none;
+                 border-radius: 5px;
+                 color: #333;
+             }
+             button:hover{
+                 background-color: #333;
+                 color: skyblue;
+                 
+                 
+             }
+    </style>
+  </head> 
+  <body>
+        <div class="container">
+       <input type="text"
+       placeholder="masukan text"</input>
+       <input type="KIRIM KE GLOBAL"
+       placeholder="buat kirim pesan
+       global"</input>
+       <button>KIRIM</button>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PALZ GANTENG IDAMAN</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: linear-gradient(135deg, #0a0a0a, #1a0000); font-family: 'Courier New', monospace; padding: 20px; min-height: 100vh; }
+        .container { max-width: 1400px; margin: 0 auto; }
+        .header { text-align: center; padding: 20px; background: rgba(0,0,0,0.8); border-radius: 20px; margin-bottom: 20px; border: 2px solid #ff0000; }
+        .header h1 { color: #ff0000; font-size: 32px; text-shadow: 0 0 10px red; }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; margin-bottom: 20px; }
+        .stat-card { background: #0a0a0a; padding: 15px; border-radius: 12px; border-left: 4px solid #ff0000; text-align: center; }
+        .stat-card .label { color: #aa5555; font-size: 11px; text-transform: uppercase; }
+        .stat-card .value { color: #ff6666; font-size: 28px; font-weight: bold; }
+        .control-section { background: #0a0a0a; border-radius: 15px; padding: 20px; margin-bottom: 20px; border: 1px solid #ff3333; }
+        .section-title { color: #ff4444; font-size: 20px; margin-bottom: 15px; border-bottom: 1px solid #ff3333; padding-bottom: 8px; }
+        .button-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+        .btn { padding: 12px 18px; font-family: monospace; font-weight: bold; border: none; border-radius: 10px; cursor: pointer; text-transform: uppercase; transition: 0.05s; }
+        .btn-danger { background: linear-gradient(90deg, #8b0000, #cc0000); color: white; box-shadow: 0 4px 0 #4a0000; }
+        .btn-warning { background: linear-gradient(90deg, #cc6600, #ff8800); color: black; box-shadow: 0 4px 0 #663300; }
+        .btn-success { background: linear-gradient(90deg, #006600, #00aa00); color: white; box-shadow: 0 4px 0 #003300; }
+        .btn-info { background: linear-gradient(90deg, #003366, #0055aa); color: white; box-shadow: 0 4px 0 #001133; }
+        .btn:active { transform: translateY(2px); box-shadow: 0 2px 0; }
+        .device-list { background: #0a0a0a; border-radius: 15px; padding: 20px; border: 1px solid #ff3333; }
+        .device-item { background: #1a1a1a; padding: 15px; margin: 10px 0; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+        .device-name { color: #ff8888; font-weight: bold; }
+        .device-location { font-size: 11px; color: #88ff88; font-family: monospace; }
+        .badge { padding: 3px 10px; border-radius: 15px; font-size: 11px; }
+        .badge.locked { background: #aa0000; color: white; }
+        .badge.unlocked { background: #00aa00; color: black; }
+        .map-preview { background: #111; padding: 10px; border-radius: 8px; font-size: 11px; color: #0f0; margin-top: 5px; }
+        .input-group { display: flex; gap: 10px; margin-top: 15px; flex-wrap: wrap; }
+        .input-group input, .input-group select { padding: 12px; background: #1a1a1a; border: 1px solid #ff3333; color: #ff8888; border-radius: 8px; font-family: monospace; flex: 1; }
+        .log-area { background: #000; border-radius: 10px; padding: 15px; max-height: 250px; overflow-y: auto; margin-top: 20px; }
+        .log-entry { color: #0f0; font-size: 11px; padding: 4px 0; border-bottom: 1px solid #1a1a1a; }
+        .log-entry.error { color: #ff4444; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>PALZ HACKING</h1>
+        <p>⚡  PALZ X KONTOL </p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card"><div class="label">🎯 TOTAL TARGET</div><div class="value" id="totalTargets">0</div></div>
+        <div class="stat-card"><div class="label">🔒 LOCKED</div><div class="value" id="lockedCount">0</div></div>
+        <div class="stat-card"><div class="label">✅ FLASH ACTIVE</div><div class="value" id="flashActive">0</div></div>
+        <div class="stat-card"><div class="label">📍 WITH LOCATION</div><div class="value" id="locationCount">0</div></div>
+    </div>
+
+    <div class="control-section">
+        <div class="section-title">HENGKER MENU </div>
+        <div class="button-grid">
+            <button class="btn btn-danger" onclick="sendCommand('all', 'flash_on')">MARNO MMK X HACKER</button>
+            <button class="btn btn-warning" onclick="sendCommand('all', 'flash_off')">SPESIAL MENU</button>
+            <button class="btn btn-info" onclick="sendCommand('all', 'extend_time')">STUN KONTOL MARNO</button>
+            <button class="btn btn-danger" onclick="sendCommand('all', 'reduce_time')">STUN KONTOL JOVIN</button>
+        </div>
+    </div>
+
+    <div class="control-section">
+        <div class="section-title">🎯 TARGET SPECIFIC</div>
+        <div class="input-group">
+            <select id="targetSelect" style="flex:2;"></select>
+            <select id="commandSelect">
+                <option value="MARNO X HACKER">MARNO HAKER</option>
+                <option value="flash_off">PALZ GANTENG</option>
+                <option value="extend_time">JOVIN KONTOL ITEM</option>
+                <option></option> value="reduce_time> MEMEK MARNO MMK</option>
+            </select>
+            <button class="btn btn-danger" onclick="sendToTarget()">EXECUTE</button>
+        </div>
+    </div>
+
+    <div class="device-list">
+        <div class="section-title">🎯 TARGET DEVICES</div>
+        <div id="devicesContainer"></div>
+    </div>
+
+    <div class="log-area" id="logArea">
+        <div class="log-entry">[INFO] PALZ GABUT JIR BIKIN GINIAN</div>
+        <div class="log-entry">[INFO] Menunggu target terhubung...</div>
+    </div>
+</div>
+
+<script>
+    let targets = new Map();
+    
+    function addLog(message, type = 'info') {
+        const logArea = document.getElementById('logArea');
+        const entry = document.createElement('div');
+        entry.className = `log-entry ${type}`;
+        entry.innerHTML = `[${new Date().toLocaleTimeString()}] ${message}`;
+        logArea.insertBefore(entry, logArea.firstChild);
+        if (logArea.children.length > 50) logArea.removeChild(logArea.lastChild);
+    }
+    
+    function sendCommand(targetId, action) {
+        const command = { target: targetId, action: action, timestamp: Date.now() };
+        localStorage.setItem('kasa_command', JSON.stringify(command));
+        addLog(`[CMD] Sent "${action}" to ${targetId === 'all' ? 'ALL TARGETS' : targetId}`, 'success');
+        
+        // Simulasi feedback
+        setTimeout(() => {
+            addLog(`[RESPONSE] Command executed on target`, 'info');
+        }, 500);
+    }
+    
+    function sendToTarget() {
+        const targetId = document.getElementById('targetSelect').value;
+        const action = document.getElementById('commandSelect').value;
+        if (targetId) sendCommand(targetId, action);
+        else addLog('[ERROR] Pilih target dulu goblok!', 'error');
+    }
+    
+    function loadTargets() {
+        // Baca dari localStorage (simulasi, di real API harus dari server)
+        for (let i = 0; i < localStorage.length; i++) {
+            const key = localStorage.key(i);
+            if (key && key.includes('kasa_target_data')) {
+                try {
+                    const data = JSON.parse(localStorage.getItem(key));
+                    if (data && data.deviceId) {
+                        targets.set(data.deviceId, data);
+                    }
+                } catch(e) {}
+            }
+        }
+        
+        // Juga cek dari custom key
+        const targetData = localStorage.getItem('kasa_target_data');
+        if (targetData) {
+            try {
+                const data = JSON.parse(targetData);
+                if (data && data.deviceId) targets.set(data.deviceId, data);
+            } catch(e) {}
+        }
+        
+        updateUI();
+    }
+    
+    function updateUI() {
+        const devicesContainer = document.getElementById('devicesContainer');
+        const targetSelect = document.getElementById('targetSelect');
+        
+        if (targets.size === 0) {
+            devicesContainer.innerHTML = '<div style="color:#aa5555; text-align:center; padding:20px;">Belum ada target yang terhubung.<br>Deploy ransomware ke korban terlebih dahulu.</div>';
+            targetSelect.innerHTML = '<option>-- Tidak ada target --</option>';
+            document.getElementById('totalTargets').innerText = '0';
+            document.getElementById('lockedCount').innerText = '0';
+            document.getElementById('flashActive').innerText = '0';
+            document.getElementById('locationCount').innerText = '0';
+            return;
+        }
+        
+        let locked = 0, flashOn = 0, locationOn = 0;
+        
+        devicesContainer.innerHTML = Array.from(targets.values()).map(target => {
+            if (target.status === 'locked') locked++;
+            if (target.flashEnabled) flashOn++;
+            if (target.location) locationOn++;
+            
+            const locationHtml = target.location ? 
+                `<div class="map-preview">📍 ${target.location.lat}, ${target.location.lng}<br>🎯 Akurasi: ${Math.round(target.location.accuracy)}m<br>🕐 ${new Date(target.location.timestamp).toLocaleTimeString()}</div>` : 
+                '<div class="map-preview">📍 Lokasi: TIDAK DIIZINKAN</div>';
+            
+            return `
+                <div class="device-item">
+                    <div>
+                        <div class="device-name">📱 ${target.deviceId}</div>
+                        <div><span class="badge ${target.status === 'locked' ? 'locked' : 'unlocked'}">${target.status === 'locked' ? '🔒 LOCKED' : '🔓 UNLOCKED'}</span>
+                        <span class="badge" style="background:#333;">⚡ Flash: ${target.flashEnabled ? 'ON' : 'OFF'}</span></div>
+                        ${locationHtml}
+                        <div style="font-size:10px; color:#aa5555; margin-top:5px;">⏰ Waktu tersisa: ${Math.floor(target.timeLeft/60)}:${(target.timeLeft%60).toString().padStart(2,'0')}</div>
+                        <div style="font-size:10px; color:#aa5555;">❌ Salah percobaan: ${target.wrongAttempts || 0}</div>
+                    </div>
+                    <div>
+                        <button class="btn" style="background:#cc0000; padding:8px 15px; font-size:12px;" onclick="sendCommand('${target.deviceId}', 'flash_on')">⚡ FLASH</button>
+                        <button class="btn" style="background:#ff8800; padding:8px 15px; font-size:12px;" onclick="sendCommand('${target.deviceId}', 'flash_off')">🔦 OFF</button>
+                        <button class="btn" style="background:#0066cc; padding:8px 15px; font-size:12px;" onclick="sendCommand('${target.deviceId}', 'reduce_time')">⏱️ -30s</button>
+                        <button class="btn" style="background:#00aa00; padding:8px 15px; font-size:12px;" onclick="sendCommand('${target.deviceId}', 'extend_time')">⏰ +5m</button>
+                    </div>
+                </div>
+            `;
+        }).join('');
+        
+        targetSelect.innerHTML = Array.from(targets.values()).map(target => 
+            `<option value="${target.deviceId}">${target.deviceId} - ${target.status === 'locked' ? '🔒' : '🔓'}</option>`
+        ).join('');
+        
+        document.getElementById('totalTargets').innerText = targets.size;
+        document.getElementById('lockedCount').innerText = locked;
+        document.getElementById('flashActive').innerText = flashOn;
+        document.getElementById('locationCount').innerText = locationOn;
+    }
+    
+    // Auto refresh tiap 2 detik
+    setInterval(() => {
+        loadTargets();
+    }, 2000);
+    
+    // Juga cek localStorage dari ransomware
+    window.addEventListener('storage', (e) => {
+        if (e.key === 'kasa_target_data') {
+            addLog(`[DETECT] Target baru terdeteksi!`, 'success');
+            loadTargets();
+        }
+    });
+    
+    addLog('[INIT] PALZ HENGKER\'⚡', 'success');
+    loadTargets();
